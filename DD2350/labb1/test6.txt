@@ -1,0 +1,4 @@
+set 1 17
+set 3 13
+get 1
+get 3 
