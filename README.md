@@ -1,4 +1,4 @@
-# KTH 🏛️☘︎
+# 🏛️ KTH 🏛️
 Contains most of my code from courses in the Computer Science and Engineering degree program at KTH. 
 
 | Course | Name | Credits | 
